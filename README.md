@@ -2,7 +2,7 @@
 <br>⚒️ Electronics, Prototyping & Hardware design<br>⚔️ Binary RE & Firmware Extraction<br>🤖 Software Development & Low Level programming<br><br> Currently studying Computer Engineering at JKUAT and working at Safaricom PLC.
 
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=puppykiwi&theme=radical&hide_border=true&include_all_commits=true&count_private=false&layout=compact&langs_count=8)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=puppykiwi&theme=radical&hide_border=true&include_all_commits=false&count_private=false&layout=compact&langs_count=8)
 
 
 ###  Rand_Quote
