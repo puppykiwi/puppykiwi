@@ -7,6 +7,7 @@
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=puppykiwi&theme=radical&hide_border=true&include_all_commits=true&count_private=false&layout=compact&langs_count=10)
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=puppykiwi&langs_count=5&theme=radical)](https://github-stats-extended.vercel.app/api/top-langs?username=puppykiwi&langs_count=5&theme=radical)
 
 ###  Rand_Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
