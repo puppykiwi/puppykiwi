@@ -12,4 +12,4 @@
 
 ---
 
-![Typing SVG](https://readme-stats-github.pages.dev/api/typing?lines=Flashing%20to%20MCU...%3B%20Writing%20bare-metal%20C...%3B%20Bridging%20edge%20devices...%20%3B%20Building%20real-time%20systems....%3B&theme=shadow&color=%23c9d1d9&particleColor=%2311051a&background=%238b3d09)
+![Typing SVG](https://readme-stats-github.pages.dev/api/typing?lines=%3BFlashing%20to%20MCU...%3B%20Writing%20bare-metal%20C...%3B%20Bridging%20edge%20devices...%20%3B%20Building%20real-time%20systems....%3B&theme=shadow&color=%23c9d1d9&particleColor=%2311051a&background=%238b3d09)
