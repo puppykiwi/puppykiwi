@@ -1,6 +1,6 @@
 #  TechnoPhile
 
-![Header](./github-header-banner.png)
+![Header](./header.svg)
 
 <br>⚒️ Electronics, Prototyping & Hardware design<br>⚔️ Binary RE & Firmware Extraction<br>🤖 Software Development & Low Level programming<br><br> Currently studying Computer Engineering at JKUAT and working at Safaricom PLC.
 
