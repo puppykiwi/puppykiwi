@@ -1,4 +1,3 @@
-#  TechnoPhile
 
 ![Header](./header.svg)
 
