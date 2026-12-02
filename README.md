@@ -12,6 +12,4 @@
 
 ---
 
-![Typing SVG](https://readme-stats-github.pages.dev/api/typing?lines=Deploying%20to%20AWS...%3BScaling%20up%20instances...%3BAutomating%20everything.%3BBuilding%20resilient%20systems.&theme=shadow&color=%23c9d1d9&particleColor=%230d1117&background=%2358a6ff)
-
-
+![Typing SVG](https://readme-stats-github.pages.dev/api/typing?lines=Flashing%20to%20MCU...%3B%20Writing%20bare-metal%20C...%3B%20Bridging%20edge%20devices...%20%3B%20Building%20real-time%20systems....%3B&theme=shadow&color=%23c9d1d9&particleColor=%2311051a&background=%238b3d09)
